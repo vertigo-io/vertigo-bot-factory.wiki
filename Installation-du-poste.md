@@ -3,6 +3,7 @@
 ### Prérequis
 Installation d'éclipse (pas de version particulière)
 Installation de apache tomcat 9 
+Installation de Java 11
 
 ### Définition
 <env_python> : dossier ou l'environnement python (étape mise en place de l'environnement rasa) a été créé.
