@@ -12,6 +12,7 @@ Installation de Java 11
 - Demander les droits d'accès au repo git
 - Cloner les sources : git clone https://github.com/vertigo-io/vertigo-bot-factory.git
 - Dans Eclipse, importer un nouveau projet Maven
+- Si nécessaire, changer le build path pour utiliser Java 11
 
 ### Mise en place de l'environnement rasa
 Voir [Installation de rasa](https://github.com/vertigo-io/vertigo-bot-factory/wiki/Installation-rasa)
