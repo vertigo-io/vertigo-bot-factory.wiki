@@ -19,7 +19,7 @@ Voir [Installation de rasa](https://github.com/vertigo-io/vertigo-bot-factory/wi
 
 
 ### Mise en place du contexte et tomcat
-Dans le contexte.xml de vertigo-bot-designer : 
+Dans le contexte.xml de vertigo-bot-executor : 
 - Remplacement de la valeur de la variable rasa_exe_path : <env_python>\\\\Scripts\\\\rasa
 - Remplacement de la valeur de la variable rasa_exe_bot : <env_python>\\\\rasa\\\\bot\\\\
 - Ajout un serveur tomcat 9
