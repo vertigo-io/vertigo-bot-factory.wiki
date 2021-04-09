@@ -27,7 +27,7 @@ Dans cmd visual studio builds tools
     - set INCLUDE=<installOpenSSL>\include;%INCLUDE ##Sans guillemets
     - set LIB=<installOpenSSL>\include;%LIB ##Sans guillemets
 - pip install cryptography
-- pip install rasa=1.2.3
+- pip install rasa==1.2.3
 - vérification de l'installation rasa : rasa --version (Vérifier qu'un rasa.exe se trouve dans le dossier)
 
 
