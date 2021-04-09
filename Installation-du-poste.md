@@ -10,6 +10,7 @@ Installation de apache tomcat 9
 ### Récupération du code source du projet
 - Demander les droits d'accès au repo git
 - Cloner les sources : git clone https://github.com/vertigo-io/vertigo-bot-factory.git
+- Dans Eclipse, importer un nouveau projet Maven
 
 ### Mise en place de l'environnement rasa
 Voir [Installation de rasa](https://github.com/vertigo-io/vertigo-bot-factory/wiki/Installation-rasa)
